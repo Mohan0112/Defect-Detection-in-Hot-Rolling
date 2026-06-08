@@ -163,8 +163,4 @@ Python · XGBoost · LightGBM · CatBoost · scikit-learn · NumPy · pandas
 
 ---
 
-## License
-
-MIT — see [LICENSE](LICENSE).
-
 *Note: the competition dataset is not redistributed here. See [`data/README.md`](data/README.md).*
